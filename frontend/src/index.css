@@ -1,0 +1,41 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    @apply m-0 p-0 overflow-hidden font-sans antialiased text-neutral-100 bg-neutral-950;
+  }
+
+  html {
+    @apply antialiased;
+  }
+
+  html.light {
+    filter: invert(1) hue-rotate(180deg);
+    background-color: white;
+  }
+
+  /* Reverse the filter for all visual media to preserve their original colors */
+  html.light img,
+  html.light video,
+  html.light .preview-background {
+    filter: invert(1) hue-rotate(180deg);
+  }
+}
+
+/* Custom scrollbar for better visual appeal */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+::-webkit-scrollbar-track {
+  background: transparent; 
+}
+::-webkit-scrollbar-thumb {
+  background: rgba(255, 255, 255, 0.2); 
+  border-radius: 4px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(255, 255, 255, 0.3); 
+}
