@@ -5,11 +5,19 @@ import chokidar from 'chokidar';
 import { EventEmitter } from 'events';
 import { AssetMetadata, AssetType, Container } from './types/interfaces';
 import { loadConfig } from './configApi';
+import { CacheManager } from './cacheManager';
+import { cleanupThumbnails } from './imageApi';
 
 export class Scanner extends EventEmitter {
     private watcher?: chokidar.FSWatcher;
     private containers: Map<string, Container> = new Map();
     private rootLibraryPath: string = loadConfig().libraryPath;
+    private cache: CacheManager;
+
+    constructor() {
+        super();
+        this.cache = new CacheManager(path.join(__dirname, '../../'));
+    }
 
     getRootPath() {
         return this.rootLibraryPath;
@@ -53,45 +61,68 @@ export class Scanner extends EventEmitter {
     }
 
     private removePath(itemPath: string) {
-        if (this.containers.has(itemPath)) {
+        const container = this.containers.get(itemPath);
+        if (container) {
             this.containers.delete(itemPath);
+            this.cache.delete(itemPath);
+            cleanupThumbnails(container.id);
             this.emit('container-removed', itemPath);
-            console.log(`Removed container: ${itemPath}`);
+            console.log(`Removed container and thumbnails: ${itemPath}`);
         }
     }
 
     private async processPath(itemPath: string, isDir: boolean) {
         if (itemPath === this.rootLibraryPath) return;
 
-        let type: AssetType = 'Unknown';
-        
-        if (!isDir && itemPath.toLowerCase().endsWith('.zip')) {
-            type = await this.peekIntoZip(itemPath);
-        } else if (isDir) {
-            type = await this.peekIntoFolder(itemPath);
-        } else {
-            // Not a zip or folder container
-            return;
-        }
+        try {
+            const stat = await fs.promises.stat(itemPath);
+            const cached = this.cache.get(itemPath);
 
-        const metadata = await this.ensureMetadata(itemPath, type, isDir);
-        
-        const container: Container = {
-            id: Buffer.from(itemPath).toString('base64'),
-            name: path.basename(itemPath),
-            isZip: !isDir,
-            path: itemPath,
-            metadata
-        };
+            if (cached && cached.mtime === stat.mtimeMs && cached.size === stat.size) {
+                const container: Container = {
+                    id: cached.id,
+                    name: path.basename(itemPath),
+                    isZip: !isDir,
+                    path: itemPath,
+                    metadata: cached.metadata
+                };
+                this.containers.set(itemPath, container);
+                this.emit('container-added', container);
+                console.log(`Cache hit: ${itemPath}`);
+                return;
+            }
 
-        const isNew = !this.containers.has(itemPath);
-        this.containers.set(itemPath, container);
+            let type: AssetType = 'Unknown';
+            if (!isDir && itemPath.toLowerCase().endsWith('.zip')) {
+                type = await this.peekIntoZip(itemPath);
+            } else if (isDir) {
+                type = await this.peekIntoFolder(itemPath);
+            } else {
+                return;
+            }
 
-        if (isNew) {
+            const metadata = await this.ensureMetadata(itemPath, type, isDir);
+            
+            const container: Container = {
+                id: Buffer.from(itemPath).toString('base64'),
+                name: path.basename(itemPath),
+                isZip: !isDir,
+                path: itemPath,
+                metadata
+            };
+
+            this.containers.set(itemPath, container);
+            this.cache.set(itemPath, {
+                id: container.id,
+                mtime: stat.mtimeMs,
+                size: stat.size,
+                metadata: container.metadata
+            });
+
             this.emit('container-added', container);
             console.log(`Discovered: ${itemPath} [${type}]`);
-        } else {
-            this.emit('container-updated', container);
+        } catch (e) {
+            console.error(`Error processing path ${itemPath}:`, e);
         }
     }
 

@@ -11,6 +11,20 @@ if (!fs.existsSync(THUMBNAIL_DIR)) {
     fs.mkdirSync(THUMBNAIL_DIR, { recursive: true });
 }
 
+export function cleanupThumbnails(containerId: string) {
+    if (!fs.existsSync(THUMBNAIL_DIR)) return;
+    const files = fs.readdirSync(THUMBNAIL_DIR);
+    for (const file of files) {
+        if (file.startsWith(`${containerId}__`)) {
+            try {
+                fs.unlinkSync(path.join(THUMBNAIL_DIR, file));
+            } catch (e) {
+                console.error(`Failed to delete thumbnail ${file}`, e);
+            }
+        }
+    }
+}
+
 export function setupImageRoutes(app: Application, scanner: Scanner) {
     // 1. Get List of Images for a Container
     app.get('/api/containers/:id/images', async (req: Request, res: Response) => {
@@ -55,28 +69,42 @@ export function setupImageRoutes(app: Application, scanner: Scanner) {
         const container = containers.find(c => c.id === containerId);
         if (!container) return res.status(404).send('Container not found');
 
-        // Check cache first
-        const cacheKey = crypto.createHash('md5').update(`${container.path}-${imagePath}`).digest('hex');
-        const cachedThumbPath = path.join(THUMBNAIL_DIR, `${cacheKey}.webp`);
-        
-        if (fs.existsSync(cachedThumbPath)) {
-            return res.sendFile(cachedThumbPath);
-        }
-
         try {
+            let mtime = 0;
+            if (!container.isZip) {
+                const fullPath = path.join(container.path, imagePath);
+                if (fs.existsSync(fullPath)) {
+                    const stat = await fs.promises.stat(fullPath);
+                    mtime = stat.mtimeMs;
+                } else {
+                    return res.status(404).send('Image not found');
+                }
+            } else {
+                // For ZIPs, we could peek entry mtime, but for now we'll use the zip's mtime
+                // to keep it fast, or just the zip path.
+                // Actually, let's just use the zip's mtime for all images in it for simplicity.
+                const stat = await fs.promises.stat(container.path);
+                mtime = stat.mtimeMs;
+            }
+
+            // Check cache with mtime in key
+            // Use a structured name: containerId__imageHash__mtime.webp
+            const imageHash = crypto.createHash('md5').update(imagePath).digest('hex');
+            const cachedThumbPath = path.join(THUMBNAIL_DIR, `${container.id}__${imageHash}__${mtime}.webp`);
+            
+            if (fs.existsSync(cachedThumbPath)) {
+                return res.sendFile(cachedThumbPath);
+            }
+
             if (container.isZip) {
                 await extractAndThumbnailZip(container.path, imagePath, cachedThumbPath, res);
             } else {
                 const fullPath = path.join(container.path, imagePath);
-                if (fs.existsSync(fullPath)) {
-                    await createAndSendThumbnail(fs.createReadStream(fullPath), cachedThumbPath, res);
-                } else {
-                    res.status(404).send('Image found');
-                }
+                await createAndSendThumbnail(fs.createReadStream(fullPath), cachedThumbPath, res);
             }
         } catch (e) {
             console.error('Thumbnail error', e);
-            res.status(500).send('Failed to generate thumbnail');
+            if (!res.headersSent) res.status(500).send('Failed to generate thumbnail');
         }
     });
 

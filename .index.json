@@ -1,0 +1,1861 @@
+{
+  "D:\\GameAssets\\WEAPONS": {
+    "id": "RDpcR2FtZUFzc2V0c1xXRUFQT05T",
+    "mtime": 1773784602004.6704,
+    "size": 0,
+    "metadata": {
+      "Theme": "",
+      "InferredType": "2D Asset",
+      "UserTags": [],
+      "LastScannedDate": "2026-03-17T23:30:46.818Z",
+      "Hidden": false,
+      "SizeInBytes": 28150
+    }
+  },
+  "D:\\GameAssets\\stylizeddungeonspacklowpoly": {
+    "id": "RDpcR2FtZUFzc2V0c1xzdHlsaXplZGR1bmdlb25zcGFja2xvd3BvbHk=",
+    "mtime": 1773784602003.664,
+    "size": 0,
+    "metadata": {
+      "Theme": "",
+      "InferredType": "2D Asset",
+      "UserTags": [],
+      "LastScannedDate": "2026-03-17T23:30:46.821Z",
+      "Hidden": false,
+      "SizeInBytes": 114800468
+    }
+  },
+  "D:\\GameAssets\\WorkspaceManagement": {
+    "id": "RDpcR2FtZUFzc2V0c1xXb3Jrc3BhY2VNYW5hZ2VtZW50",
+    "mtime": 1773784602004.6704,
+    "size": 0,
+    "metadata": {
+      "Theme": "",
+      "InferredType": "Unknown",
+      "UserTags": [],
+      "LastScannedDate": "2026-03-17T23:30:46.821Z",
+      "Hidden": true,
+      "SizeInBytes": 351
+    }
+  },
+  "D:\\GameAssets\\RPG Graphics Pack - Tiles - Cave": {
+    "id": "RDpcR2FtZUFzc2V0c1xSUEcgR3JhcGhpY3MgUGFjayAtIFRpbGVzIC0gQ2F2ZQ==",
+    "mtime": 1773784602001.0425,
+    "size": 0,
+    "metadata": {
+      "Theme": "",
+      "InferredType": "2D Asset",
+      "UserTags": [],
+      "LastScannedDate": "2026-03-17T23:30:46.826Z",
+      "Hidden": false,
+      "SizeInBytes": 724361
+    }
+  },
+  "D:\\GameAssets\\ComponentsData": {
+    "id": "RDpcR2FtZUFzc2V0c1xDb21wb25lbnRzRGF0YQ==",
+    "mtime": 1773784601989.6284,
+    "size": 0,
+    "metadata": {
+      "Theme": "",
+      "InferredType": "Unknown",
+      "UserTags": [],
+      "LastScannedDate": "2026-03-17T23:30:46.829Z",
+      "Hidden": true,
+      "SizeInBytes": 339
+    }
+  },
+  "D:\\GameAssets\\Media": {
+    "id": "RDpcR2FtZUFzc2V0c1xNZWRpYQ==",
+    "mtime": 1773784601997.513,
+    "size": 0,
+    "metadata": {
+      "Theme": "",
+      "InferredType": "Unknown",
+      "UserTags": [],
+      "LastScannedDate": "2026-03-17T23:30:46.830Z",
+      "Hidden": true,
+      "SizeInBytes": 135324
+    }
+  },
+  "D:\\GameAssets\\pixelherobase": {
+    "id": "RDpcR2FtZUFzc2V0c1xwaXhlbGhlcm9iYXNl",
+    "mtime": 1773784601999.0264,
+    "size": 0,
+    "metadata": {
+      "Theme": "",
+      "InferredType": "2D Asset",
+      "UserTags": [],
+      "LastScannedDate": "2026-03-17T23:30:46.834Z",
+      "Hidden": false,
+      "SizeInBytes": 1121709
+    }
+  },
+  "D:\\GameAssets\\polycitybigcartoonpack": {
+    "id": "RDpcR2FtZUFzc2V0c1xwb2x5Y2l0eWJpZ2NhcnRvb25wYWNr",
+    "mtime": 1773784602001.0425,
+    "size": 0,
+    "metadata": {
+      "Theme": "",
+      "InferredType": "2D Asset",
+      "UserTags": [],
+      "LastScannedDate": "2026-03-17T23:30:46.841Z",
+      "Hidden": false,
+      "SizeInBytes": 21659197
+    }
+  },
+  "D:\\GameAssets\\tinytinyheroes_armies": {
+    "id": "RDpcR2FtZUFzc2V0c1x0aW55dGlueWhlcm9lc19hcm1pZXM=",
+    "mtime": 1773784602003.664,
+    "size": 0,
+    "metadata": {
+      "Theme": "",
+      "InferredType": "2D Asset",
+      "UserTags": [],
+      "LastScannedDate": "2026-03-17T23:30:46.842Z",
+      "Hidden": false,
+      "SizeInBytes": 1202899
+    }
+  },
+  "D:\\GameAssets\\5evil-castle-tile-pack": {
+    "id": "RDpcR2FtZUFzc2V0c1w1ZXZpbC1jYXN0bGUtdGlsZS1wYWNr",
+    "mtime": 1773784601987.4363,
+    "size": 0,
+    "metadata": {
+      "Theme": "",
+      "InferredType": "2D Asset",
+      "UserTags": [],
+      "LastScannedDate": "2026-03-17T23:30:46.843Z",
+      "Hidden": false,
+      "SizeInBytes": 1066527
+    }
+  },
+  "D:\\GameAssets\\classic-school-tiles": {
+    "id": "RDpcR2FtZUFzc2V0c1xjbGFzc2ljLXNjaG9vbC10aWxlcw==",
+    "mtime": 1773784601989.6284,
+    "size": 0,
+    "metadata": {
+      "Theme": "",
+      "InferredType": "2D Asset",
+      "UserTags": [],
+      "LastScannedDate": "2026-03-17T23:30:46.844Z",
+      "Hidden": false,
+      "SizeInBytes": 677188
+    }
+  },
+  "D:\\GameAssets\\Sci-Fi Tiles Pack": {
+    "id": "RDpcR2FtZUFzc2V0c1xTY2ktRmkgVGlsZXMgUGFjaw==",
+    "mtime": 1773789323318.8782,
+    "size": 0,
+    "metadata": {
+      "Theme": "",
+      "InferredType": "2D Asset",
+      "UserTags": [],
+      "LastScannedDate": "2026-03-17T23:30:46.848Z",
+      "Hidden": false,
+      "SizeInBytes": 1236012
+    }
+  },
+  "D:\\GameAssets\\fireplaces": {
+    "id": "RDpcR2FtZUFzc2V0c1xmaXJlcGxhY2Vz",
+    "mtime": 1773784601992.2136,
+    "size": 0,
+    "metadata": {
+      "Theme": "",
+      "InferredType": "2D Asset",
+      "UserTags": [],
+      "LastScannedDate": "2026-03-17T23:30:46.861Z",
+      "Hidden": false,
+      "SizeInBytes": 36310
+    }
+  },
+  "D:\\GameAssets\\isometric Tilesets": {
+    "id": "RDpcR2FtZUFzc2V0c1xpc29tZXRyaWMgVGlsZXNldHM=",
+    "mtime": 1773784601995.5164,
+    "size": 0,
+    "metadata": {
+      "Theme": "",
+      "InferredType": "2D Asset",
+      "UserTags": [],
+      "LastScannedDate": "2026-03-17T23:30:46.869Z",
+      "Hidden": false,
+      "SizeInBytes": 3820245
+    }
+  },
+  "D:\\GameAssets\\RPG Maker VX Ace Tutorials": {
+    "id": "RDpcR2FtZUFzc2V0c1xSUEcgTWFrZXIgVlggQWNlIFR1dG9yaWFscw==",
+    "mtime": 1773784602003.664,
+    "size": 0,
+    "metadata": {
+      "Theme": "",
+      "InferredType": "Unknown",
+      "UserTags": [],
+      "LastScannedDate": "2026-03-17T23:30:46.871Z",
+      "Hidden": true,
+      "SizeInBytes": 34606470
+    }
+  },
+  "D:\\GameAssets\\RPG Graphics Pack - Tiles - Dungeon": {
+    "id": "RDpcR2FtZUFzc2V0c1xSUEcgR3JhcGhpY3MgUGFjayAtIFRpbGVzIC0gRHVuZ2Vvbg==",
+    "mtime": 1773784602001.0425,
+    "size": 0,
+    "metadata": {
+      "Theme": "",
+      "InferredType": "2D Asset",
+      "UserTags": [],
+      "LastScannedDate": "2026-03-17T23:30:46.871Z",
+      "Hidden": false,
+      "SizeInBytes": 162335
+    }
+  },
+  "D:\\GameAssets\\Anim": {
+    "id": "RDpcR2FtZUFzc2V0c1xBbmlt",
+    "mtime": 1773784601988.621,
+    "size": 0,
+    "metadata": {
+      "Theme": "",
+      "InferredType": "2D Asset",
+      "UserTags": [],
+      "LastScannedDate": "2026-03-17T23:30:46.873Z",
+      "Hidden": false,
+      "SizeInBytes": 917643
+    }
+  },
+  "D:\\GameAssets\\WANTED - Michael Rookard": {
+    "id": "RDpcR2FtZUFzc2V0c1xXQU5URUQgLSBNaWNoYWVsIFJvb2thcmQ=",
+    "mtime": 1773789556407.258,
+    "size": 0,
+    "metadata": {
+      "Theme": "",
+      "InferredType": "2D Asset",
+      "UserTags": [],
+      "LastScannedDate": "2026-03-17T23:30:46.880Z",
+      "Hidden": false,
+      "SizeInBytes": 87938279
+    }
+  },
+  "D:\\GameAssets\\commontreasurechest": {
+    "id": "RDpcR2FtZUFzc2V0c1xjb21tb250cmVhc3VyZWNoZXN0",
+    "mtime": 1773784601989.6284,
+    "size": 0,
+    "metadata": {
+      "Theme": "",
+      "InferredType": "2D Asset",
+      "UserTags": [],
+      "LastScannedDate": "2026-03-17T23:30:46.888Z",
+      "Hidden": false,
+      "SizeInBytes": 2484661
+    }
+  },
+  "D:\\GameAssets\\rpgclassbadges": {
+    "id": "RDpcR2FtZUFzc2V0c1xycGdjbGFzc2JhZGdlcw==",
+    "mtime": 1773784602002.049,
+    "size": 0,
+    "metadata": {
+      "Theme": "",
+      "InferredType": "2D Asset",
+      "UserTags": [],
+      "LastScannedDate": "2026-03-17T23:30:46.897Z",
+      "Hidden": false,
+      "SizeInBytes": 185495232
+    }
+  },
+  "D:\\GameAssets\\rpgprofessionsbadges": {
+    "id": "RDpcR2FtZUFzc2V0c1xycGdwcm9mZXNzaW9uc2JhZGdlcw==",
+    "mtime": 1773784602002.049,
+    "size": 0,
+    "metadata": {
+      "Theme": "",
+      "InferredType": "2D Asset",
+      "UserTags": [],
+      "LastScannedDate": "2026-03-17T23:30:46.905Z",
+      "Hidden": false,
+      "SizeInBytes": 227601495
+    }
+  },
+  "D:\\GameAssets\\2D Hand Painted - Interior Tileset": {
+    "id": "RDpcR2FtZUFzc2V0c1wyRCBIYW5kIFBhaW50ZWQgLSBJbnRlcmlvciBUaWxlc2V0",
+    "mtime": 1773784601985.928,
+    "size": 0,
+    "metadata": {
+      "Theme": "",
+      "InferredType": "2D Asset",
+      "UserTags": [],
+      "LastScannedDate": "2026-03-17T23:51:23.640Z",
+      "Hidden": true,
+      "SizeInBytes": 76424479
+    }
+  },
+  "D:\\GameAssets\\beginners-guide-to-rpg-maker-audio": {
+    "id": "RDpcR2FtZUFzc2V0c1xiZWdpbm5lcnMtZ3VpZGUtdG8tcnBnLW1ha2VyLWF1ZGlv",
+    "mtime": 1773784601992.2136,
+    "size": 0,
+    "metadata": {
+      "Theme": "",
+      "InferredType": "2D Asset",
+      "UserTags": [],
+      "LastScannedDate": "2026-03-17T23:51:23.646Z",
+      "Hidden": true,
+      "SizeInBytes": 47874447
+    }
+  },
+  "D:\\GameAssets\\racesbadges": {
+    "id": "RDpcR2FtZUFzc2V0c1xyYWNlc2JhZGdlcw==",
+    "mtime": 1773784602000.0261,
+    "size": 0,
+    "metadata": {
+      "Theme": "",
+      "InferredType": "2D Asset",
+      "UserTags": [],
+      "LastScannedDate": "2026-03-17T23:30:46.909Z",
+      "Hidden": false,
+      "SizeInBytes": 247355120
+    }
+  },
+  "D:\\GameAssets\\trophyartpack": {
+    "id": "RDpcR2FtZUFzc2V0c1x0cm9waHlhcnRwYWNr",
+    "mtime": 1773784602003.664,
+    "size": 0,
+    "metadata": {
+      "Theme": "",
+      "InferredType": "2D Asset",
+      "UserTags": [],
+      "LastScannedDate": "2026-03-17T23:30:46.913Z",
+      "Hidden": false,
+      "SizeInBytes": 31559549
+    }
+  },
+  "D:\\GameAssets\\sci-fichests": {
+    "id": "RDpcR2FtZUFzc2V0c1xzY2ktZmljaGVzdHM=",
+    "mtime": 1773784602002.049,
+    "size": 0,
+    "metadata": {
+      "Theme": "",
+      "InferredType": "2D Asset",
+      "UserTags": [],
+      "LastScannedDate": "2026-03-17T23:30:46.913Z",
+      "Hidden": false,
+      "SizeInBytes": 34735514
+    }
+  },
+  "D:\\GameAssets\\Fire Animations": {
+    "id": "RDpcR2FtZUFzc2V0c1xGaXJlIEFuaW1hdGlvbnM=",
+    "mtime": 1773784601991.2078,
+    "size": 0,
+    "metadata": {
+      "Theme": "",
+      "InferredType": "2D Asset",
+      "UserTags": [],
+      "LastScannedDate": "2026-03-17T23:30:46.920Z",
+      "Hidden": false,
+      "SizeInBytes": 67765
+    }
+  },
+  "D:\\GameAssets\\RPG CHARACTERS": {
+    "id": "RDpcR2FtZUFzc2V0c1xSUEcgQ0hBUkFDVEVSUw==",
+    "mtime": 1773784602000.0261,
+    "size": 0,
+    "metadata": {
+      "Theme": "",
+      "InferredType": "2D Asset",
+      "UserTags": [],
+      "LastScannedDate": "2026-03-17T23:30:46.927Z",
+      "Hidden": false,
+      "SizeInBytes": 71636
+    }
+  },
+  "D:\\GameAssets\\Chests Animations": {
+    "id": "RDpcR2FtZUFzc2V0c1xDaGVzdHMgQW5pbWF0aW9ucw==",
+    "mtime": 1773784601989.6284,
+    "size": 0,
+    "metadata": {
+      "Theme": "",
+      "InferredType": "2D Asset",
+      "UserTags": [],
+      "LastScannedDate": "2026-03-17T23:30:46.934Z",
+      "Hidden": false,
+      "SizeInBytes": 56618
+    }
+  },
+  "D:\\GameAssets\\Animated": {
+    "id": "RDpcR2FtZUFzc2V0c1xBbmltYXRlZA==",
+    "mtime": 1773784601988.621,
+    "size": 0,
+    "metadata": {
+      "Theme": "",
+      "InferredType": "2D Asset",
+      "UserTags": [],
+      "LastScannedDate": "2026-03-17T23:30:46.938Z",
+      "Hidden": false,
+      "SizeInBytes": 653277
+    }
+  },
+  "D:\\GameAssets\\fantasyrunesicons": {
+    "id": "RDpcR2FtZUFzc2V0c1xmYW50YXN5cnVuZXNpY29ucw==",
+    "mtime": 1773784601991.2078,
+    "size": 0,
+    "metadata": {
+      "Theme": "",
+      "InferredType": "2D Asset",
+      "UserTags": [],
+      "LastScannedDate": "2026-03-17T23:30:46.944Z",
+      "Hidden": false,
+      "SizeInBytes": 14423493
+    }
+  },
+  "D:\\GameAssets\\RPG GAME WEAPONS V1": {
+    "id": "RDpcR2FtZUFzc2V0c1xSUEcgR0FNRSBXRUFQT05TIFYx",
+    "mtime": 1773784602000.0261,
+    "size": 0,
+    "metadata": {
+      "Theme": "",
+      "InferredType": "2D Asset",
+      "UserTags": [],
+      "LastScannedDate": "2026-03-17T23:30:46.953Z",
+      "Hidden": false,
+      "SizeInBytes": 77841514
+    }
+  },
+  "D:\\GameAssets\\2D guns": {
+    "id": "RDpcR2FtZUFzc2V0c1wyRCBndW5z",
+    "mtime": 1773784601985.928,
+    "size": 0,
+    "metadata": {
+      "Theme": "",
+      "InferredType": "2D Asset",
+      "UserTags": [],
+      "LastScannedDate": "2026-03-17T23:30:46.952Z",
+      "Hidden": false,
+      "SizeInBytes": 37510538
+    }
+  },
+  "D:\\GameAssets\\Old_School_Modern": {
+    "id": "RDpcR2FtZUFzc2V0c1xPbGRfU2Nob29sX01vZGVybg==",
+    "mtime": 1773784601999.0264,
+    "size": 0,
+    "metadata": {
+      "Theme": "",
+      "InferredType": "2D Asset",
+      "UserTags": [],
+      "LastScannedDate": "2026-03-17T23:30:46.957Z",
+      "Hidden": false,
+      "SizeInBytes": 536016
+    }
+  },
+  "D:\\GameAssets\\shieldsbadges": {
+    "id": "RDpcR2FtZUFzc2V0c1xzaGllbGRzYmFkZ2Vz",
+    "mtime": 1773784602003.047,
+    "size": 0,
+    "metadata": {
+      "Theme": "",
+      "InferredType": "2D Asset",
+      "UserTags": [],
+      "LastScannedDate": "2026-03-17T23:30:46.957Z",
+      "Hidden": false,
+      "SizeInBytes": 227507024
+    }
+  },
+  "D:\\GameAssets\\Sci-Fi Battlebacks": {
+    "id": "RDpcR2FtZUFzc2V0c1xTY2ktRmkgQmF0dGxlYmFja3M=",
+    "mtime": 1773789323318.8782,
+    "size": 0,
+    "metadata": {
+      "Theme": "",
+      "InferredType": "2D Asset",
+      "UserTags": [],
+      "LastScannedDate": "2026-03-17T23:30:46.957Z",
+      "Hidden": false,
+      "SizeInBytes": 81182105
+    }
+  },
+  "D:\\GameAssets\\sci-firanksicons": {
+    "id": "RDpcR2FtZUFzc2V0c1xzY2ktZmlyYW5rc2ljb25z",
+    "mtime": 1773792853072.348,
+    "size": 0,
+    "metadata": {
+      "Theme": "",
+      "InferredType": "2D Asset",
+      "UserTags": [],
+      "LastScannedDate": "2026-03-18T00:23:18.115Z",
+      "Hidden": false,
+      "SizeInBytes": 3514201
+    }
+  },
+  "D:\\GameAssets\\2D Hand Painted - Town Tileset": {
+    "id": "RDpcR2FtZUFzc2V0c1wyRCBIYW5kIFBhaW50ZWQgLSBUb3duIFRpbGVzZXQ=",
+    "mtime": 1773784601985.928,
+    "size": 0,
+    "metadata": {
+      "Theme": "",
+      "InferredType": "2D Asset",
+      "UserTags": [],
+      "LastScannedDate": "2026-03-17T23:30:46.955Z",
+      "Hidden": false,
+      "SizeInBytes": 113534548
+    }
+  },
+  "D:\\GameAssets\\Misc": {
+    "id": "RDpcR2FtZUFzc2V0c1xNaXNj",
+    "mtime": 1773784601998.0193,
+    "size": 0,
+    "metadata": {
+      "Theme": "",
+      "InferredType": "2D Asset",
+      "UserTags": [],
+      "LastScannedDate": "2026-03-17T23:30:46.982Z",
+      "Hidden": false,
+      "SizeInBytes": 91204316
+    }
+  },
+  "D:\\GameAssets\\rpgdungeontilesetplus2bonuscharacters": {
+    "id": "RDpcR2FtZUFzc2V0c1xycGdkdW5nZW9udGlsZXNldHBsdXMyYm9udXNjaGFyYWN0ZXJz",
+    "mtime": 1773784602002.049,
+    "size": 0,
+    "metadata": {
+      "Theme": "",
+      "InferredType": "2D Asset",
+      "UserTags": [],
+      "LastScannedDate": "2026-03-17T23:30:46.983Z",
+      "Hidden": false,
+      "SizeInBytes": 1485773
+    }
+  },
+  "D:\\GameAssets\\ranksicons": {
+    "id": "RDpcR2FtZUFzc2V0c1xyYW5rc2ljb25z",
+    "mtime": 1773784602000.0261,
+    "size": 0,
+    "metadata": {
+      "Theme": "",
+      "InferredType": "2D Asset",
+      "UserTags": [],
+      "LastScannedDate": "2026-03-17T23:30:46.975Z",
+      "Hidden": false,
+      "SizeInBytes": 26396385
+    }
+  },
+  "D:\\GameAssets\\rpgoverworldtileset": {
+    "id": "RDpcR2FtZUFzc2V0c1xycGdvdmVyd29ybGR0aWxlc2V0",
+    "mtime": 1773784602002.049,
+    "size": 0,
+    "metadata": {
+      "Theme": "",
+      "InferredType": "2D Asset",
+      "UserTags": [],
+      "LastScannedDate": "2026-03-17T23:30:46.988Z",
+      "Hidden": false,
+      "SizeInBytes": 3547196
+    }
+  },
+  "D:\\GameAssets\\fantasybanners": {
+    "id": "RDpcR2FtZUFzc2V0c1xmYW50YXN5YmFubmVycw==",
+    "mtime": 1773784601991.2078,
+    "size": 0,
+    "metadata": {
+      "Theme": "",
+      "InferredType": "2D Asset",
+      "UserTags": [],
+      "LastScannedDate": "2026-03-17T23:30:46.993Z",
+      "Hidden": false,
+      "SizeInBytes": 24097132
+    }
+  },
+  "D:\\GameAssets\\legendarybattlegrounds": {
+    "id": "RDpcR2FtZUFzc2V0c1xsZWdlbmRhcnliYXR0bGVncm91bmRz",
+    "mtime": 1773784601995.5164,
+    "size": 0,
+    "metadata": {
+      "Theme": "",
+      "InferredType": "2D Asset",
+      "UserTags": [],
+      "LastScannedDate": "2026-03-17T23:30:47.000Z",
+      "Hidden": false,
+      "SizeInBytes": 11489452
+    }
+  },
+  "D:\\GameAssets\\mobilegameui": {
+    "id": "RDpcR2FtZUFzc2V0c1xtb2JpbGVnYW1ldWk=",
+    "mtime": 1773784601998.0193,
+    "size": 0,
+    "metadata": {
+      "Theme": "",
+      "InferredType": "2D Asset",
+      "UserTags": [],
+      "LastScannedDate": "2026-03-17T23:30:47.011Z",
+      "Hidden": false,
+      "SizeInBytes": 47872278
+    }
+  },
+  "D:\\GameAssets\\Outdoor and Forest Tileset": {
+    "id": "RDpcR2FtZUFzc2V0c1xPdXRkb29yIGFuZCBGb3Jlc3QgVGlsZXNldA==",
+    "mtime": 1773784601999.0264,
+    "size": 0,
+    "metadata": {
+      "Theme": "",
+      "InferredType": "2D Asset",
+      "UserTags": [],
+      "LastScannedDate": "2026-03-17T23:30:47.000Z",
+      "Hidden": false,
+      "SizeInBytes": 1472975
+    }
+  },
+  "D:\\GameAssets\\tabletopbadges": {
+    "id": "RDpcR2FtZUFzc2V0c1x0YWJsZXRvcGJhZGdlcw==",
+    "mtime": 1773784602003.664,
+    "size": 0,
+    "metadata": {
+      "Theme": "",
+      "InferredType": "2D Asset",
+      "UserTags": [],
+      "LastScannedDate": "2026-03-17T23:30:47.033Z",
+      "Hidden": false,
+      "SizeInBytes": 20528688
+    }
+  },
+  "D:\\GameAssets\\heroicui": {
+    "id": "RDpcR2FtZUFzc2V0c1xoZXJvaWN1aQ==",
+    "mtime": 1773784601994.5176,
+    "size": 0,
+    "metadata": {
+      "Theme": "",
+      "InferredType": "2D Asset",
+      "UserTags": [],
+      "LastScannedDate": "2026-03-17T23:30:47.039Z",
+      "Hidden": false,
+      "SizeInBytes": 19612066
+    }
+  },
+  "D:\\GameAssets\\blackcrusaderui": {
+    "id": "RDpcR2FtZUFzc2V0c1xibGFja2NydXNhZGVydWk=",
+    "mtime": 1773784601988.621,
+    "size": 0,
+    "metadata": {
+      "Theme": "",
+      "InferredType": "2D Asset",
+      "UserTags": [],
+      "LastScannedDate": "2026-03-17T23:30:47.050Z",
+      "Hidden": false,
+      "SizeInBytes": 8077568
+    }
+  },
+  "D:\\GameAssets\\IsoTiles": {
+    "id": "RDpcR2FtZUFzc2V0c1xJc29UaWxlcw==",
+    "mtime": 1773784601995.5164,
+    "size": 0,
+    "metadata": {
+      "Theme": "",
+      "InferredType": "2D Asset",
+      "UserTags": [],
+      "LastScannedDate": "2026-03-17T23:30:47.051Z",
+      "Hidden": false,
+      "SizeInBytes": 10249298
+    }
+  },
+  "D:\\GameAssets\\2D Hand Painted - Grassland Tileset": {
+    "id": "RDpcR2FtZUFzc2V0c1wyRCBIYW5kIFBhaW50ZWQgLSBHcmFzc2xhbmQgVGlsZXNldA==",
+    "mtime": 1773784601985.928,
+    "size": 0,
+    "metadata": {
+      "Theme": "",
+      "InferredType": "2D Asset",
+      "UserTags": [],
+      "LastScannedDate": "2026-03-17T23:30:47.053Z",
+      "Hidden": false,
+      "SizeInBytes": 180304135
+    }
+  },
+  "D:\\GameAssets\\casualui": {
+    "id": "RDpcR2FtZUFzc2V0c1xjYXN1YWx1aQ==",
+    "mtime": 1773784601988.621,
+    "size": 0,
+    "metadata": {
+      "Theme": "",
+      "InferredType": "2D Asset",
+      "UserTags": [],
+      "LastScannedDate": "2026-03-17T23:30:47.059Z",
+      "Hidden": false,
+      "SizeInBytes": 19215495
+    }
+  },
+  "D:\\GameAssets\\sci-fibadges": {
+    "id": "RDpcR2FtZUFzc2V0c1xzY2ktZmliYWRnZXM=",
+    "mtime": 1773784602002.049,
+    "size": 0,
+    "metadata": {
+      "Theme": "",
+      "InferredType": "2D Asset",
+      "UserTags": [],
+      "LastScannedDate": "2026-03-17T23:30:47.061Z",
+      "Hidden": false,
+      "SizeInBytes": 180338183
+    }
+  },
+  "D:\\GameAssets\\fantasybuttons": {
+    "id": "RDpcR2FtZUFzc2V0c1xmYW50YXN5YnV0dG9ucw==",
+    "mtime": 1773784601991.2078,
+    "size": 0,
+    "metadata": {
+      "Theme": "",
+      "InferredType": "2D Asset",
+      "UserTags": [],
+      "LastScannedDate": "2026-03-17T23:30:47.063Z",
+      "Hidden": false,
+      "SizeInBytes": 44853264
+    }
+  },
+  "D:\\GameAssets\\Parallax Mapping Guide": {
+    "id": "RDpcR2FtZUFzc2V0c1xQYXJhbGxheCBNYXBwaW5nIEd1aWRl",
+    "mtime": 1773784601999.0264,
+    "size": 0,
+    "metadata": {
+      "Theme": "",
+      "InferredType": "2D Asset",
+      "UserTags": [],
+      "LastScannedDate": "2026-03-17T23:30:47.082Z",
+      "Hidden": false,
+      "SizeInBytes": 166776086
+    }
+  },
+  "D:\\GameAssets\\2dheroescharactersbundle": {
+    "id": "RDpcR2FtZUFzc2V0c1wyZGhlcm9lc2NoYXJhY3RlcnNidW5kbGU=",
+    "mtime": 1773784601987.4363,
+    "size": 0,
+    "metadata": {
+      "Theme": "",
+      "InferredType": "2D Asset",
+      "UserTags": [],
+      "LastScannedDate": "2026-03-17T23:30:47.099Z",
+      "Hidden": false,
+      "SizeInBytes": 172369261
+    }
+  },
+  "D:\\GameAssets\\uiscifiicons": {
+    "id": "RDpcR2FtZUFzc2V0c1x1aXNjaWZpaWNvbnM=",
+    "mtime": 1773784602004.6704,
+    "size": 0,
+    "metadata": {
+      "Theme": "",
+      "InferredType": "2D Asset",
+      "UserTags": [],
+      "LastScannedDate": "2026-03-17T23:30:47.120Z",
+      "Hidden": false,
+      "SizeInBytes": 10805108
+    }
+  },
+  "D:\\GameAssets\\loadingbars": {
+    "id": "RDpcR2FtZUFzc2V0c1xsb2FkaW5nYmFycw==",
+    "mtime": 1773784601996.514,
+    "size": 0,
+    "metadata": {
+      "Theme": "",
+      "InferredType": "2D Asset",
+      "UserTags": [],
+      "LastScannedDate": "2026-03-17T23:30:47.128Z",
+      "Hidden": false,
+      "SizeInBytes": 173897835
+    }
+  },
+  "D:\\GameAssets\\gamebadges": {
+    "id": "RDpcR2FtZUFzc2V0c1xnYW1lYmFkZ2Vz",
+    "mtime": 1773784601994.5176,
+    "size": 0,
+    "metadata": {
+      "Theme": "",
+      "InferredType": "2D Asset",
+      "UserTags": [],
+      "LastScannedDate": "2026-03-17T23:30:47.127Z",
+      "Hidden": false,
+      "SizeInBytes": 51827802
+    }
+  },
+  "D:\\GameAssets\\cartoonui": {
+    "id": "RDpcR2FtZUFzc2V0c1xjYXJ0b29udWk=",
+    "mtime": 1773784601988.621,
+    "size": 0,
+    "metadata": {
+      "Theme": "",
+      "InferredType": "2D Asset",
+      "UserTags": [],
+      "LastScannedDate": "2026-03-17T23:30:47.124Z",
+      "Hidden": false,
+      "SizeInBytes": 107625030
+    }
+  },
+  "D:\\GameAssets\\fantasyrpgtilesetpack": {
+    "id": "RDpcR2FtZUFzc2V0c1xmYW50YXN5cnBndGlsZXNldHBhY2s=",
+    "mtime": 1773784601991.2078,
+    "size": 0,
+    "metadata": {
+      "Theme": "",
+      "InferredType": "2D Asset",
+      "UserTags": [],
+      "LastScannedDate": "2026-03-17T23:30:47.144Z",
+      "Hidden": false,
+      "SizeInBytes": 3931095
+    }
+  },
+  "D:\\GameAssets\\character avatar icons": {
+    "id": "RDpcR2FtZUFzc2V0c1xjaGFyYWN0ZXIgYXZhdGFyIGljb25z",
+    "mtime": 1773784601988.621,
+    "size": 0,
+    "metadata": {
+      "Theme": "",
+      "InferredType": "2D Asset",
+      "UserTags": [],
+      "LastScannedDate": "2026-03-17T23:30:47.133Z",
+      "Hidden": false,
+      "SizeInBytes": 18264812
+    }
+  },
+  "D:\\GameAssets\\questjournal": {
+    "id": "RDpcR2FtZUFzc2V0c1xxdWVzdGpvdXJuYWw=",
+    "mtime": 1773784602000.0261,
+    "size": 0,
+    "metadata": {
+      "Theme": "",
+      "InferredType": "2D Asset",
+      "UserTags": [],
+      "LastScannedDate": "2026-03-17T23:30:47.143Z",
+      "Hidden": false,
+      "SizeInBytes": 72451209
+    }
+  },
+  "D:\\GameAssets\\spacedepotui": {
+    "id": "RDpcR2FtZUFzc2V0c1xzcGFjZWRlcG90dWk=",
+    "mtime": 1773784602003.047,
+    "size": 0,
+    "metadata": {
+      "Theme": "",
+      "InferredType": "2D Asset",
+      "UserTags": [],
+      "LastScannedDate": "2026-03-17T23:30:47.168Z",
+      "Hidden": false,
+      "SizeInBytes": 16595006
+    }
+  },
+  "D:\\GameAssets\\monsterstimefantasyrpgspritepack": {
+    "id": "RDpcR2FtZUFzc2V0c1xtb25zdGVyc3RpbWVmYW50YXN5cnBnc3ByaXRlcGFjaw==",
+    "mtime": 1773784601998.0193,
+    "size": 0,
+    "metadata": {
+      "Theme": "",
+      "InferredType": "2D Asset",
+      "UserTags": [],
+      "LastScannedDate": "2026-03-17T23:30:47.145Z",
+      "Hidden": false,
+      "SizeInBytes": 4013981
+    }
+  },
+  "D:\\GameAssets\\fantasylocations": {
+    "id": "RDpcR2FtZUFzc2V0c1xmYW50YXN5bG9jYXRpb25z",
+    "mtime": 1773784601991.2078,
+    "size": 0,
+    "metadata": {
+      "Theme": "",
+      "InferredType": "2D Asset",
+      "UserTags": [],
+      "LastScannedDate": "2026-03-17T23:30:47.136Z",
+      "Hidden": false,
+      "SizeInBytes": 45361050
+    }
+  },
+  "D:\\GameAssets\\woodenui": {
+    "id": "RDpcR2FtZUFzc2V0c1x3b29kZW51aQ==",
+    "mtime": 1773784602004.6704,
+    "size": 0,
+    "metadata": {
+      "Theme": "",
+      "InferredType": "2D Asset",
+      "UserTags": [],
+      "LastScannedDate": "2026-03-17T23:30:47.175Z",
+      "Hidden": false,
+      "SizeInBytes": 17567380
+    }
+  },
+  "D:\\GameAssets\\fantasygui": {
+    "id": "RDpcR2FtZUFzc2V0c1xmYW50YXN5Z3Vp",
+    "mtime": 1773784601991.2078,
+    "size": 0,
+    "metadata": {
+      "Theme": "",
+      "InferredType": "2D Asset",
+      "UserTags": [],
+      "LastScannedDate": "2026-03-17T23:30:47.177Z",
+      "Hidden": false,
+      "SizeInBytes": 21209862
+    }
+  },
+  "D:\\GameAssets\\actionrpgarmor": {
+    "id": "RDpcR2FtZUFzc2V0c1xhY3Rpb25ycGdhcm1vcg==",
+    "mtime": 1773784601992.2136,
+    "size": 0,
+    "metadata": {
+      "Theme": "",
+      "InferredType": "2D Asset",
+      "UserTags": [],
+      "LastScannedDate": "2026-03-17T23:30:47.182Z",
+      "Hidden": false,
+      "SizeInBytes": 18275178
+    }
+  },
+  "D:\\GameAssets\\monstersavataricons": {
+    "id": "RDpcR2FtZUFzc2V0c1xtb25zdGVyc2F2YXRhcmljb25z",
+    "mtime": 1773784602003.664,
+    "size": 0,
+    "metadata": {
+      "Theme": "",
+      "InferredType": "2D Asset",
+      "UserTags": [],
+      "LastScannedDate": "2026-03-17T23:30:47.199Z",
+      "Hidden": false,
+      "SizeInBytes": 25153429
+    }
+  },
+  "D:\\GameAssets\\steampunkskillsicons": {
+    "id": "RDpcR2FtZUFzc2V0c1xzdGVhbXB1bmtza2lsbHNpY29ucw==",
+    "mtime": 1773784602163.1692,
+    "size": 0,
+    "metadata": {
+      "Theme": "",
+      "InferredType": "2D Asset",
+      "UserTags": [],
+      "LastScannedDate": "2026-03-17T23:30:47.202Z",
+      "Hidden": false,
+      "SizeInBytes": 5466235
+    }
+  },
+  "D:\\GameAssets\\platformermaps": {
+    "id": "RDpcR2FtZUFzc2V0c1xwbGF0Zm9ybWVybWFwcw==",
+    "mtime": 1773784601999.0264,
+    "size": 0,
+    "metadata": {
+      "Theme": "",
+      "InferredType": "2D Asset",
+      "UserTags": [],
+      "LastScannedDate": "2026-03-17T23:30:47.217Z",
+      "Hidden": false,
+      "SizeInBytes": 92295227
+    }
+  },
+  "D:\\GameAssets\\actionrpgloot": {
+    "id": "RDpcR2FtZUFzc2V0c1xhY3Rpb25ycGdsb290",
+    "mtime": 1773784601992.2136,
+    "size": 0,
+    "metadata": {
+      "Theme": "",
+      "InferredType": "2D Asset",
+      "UserTags": [],
+      "LastScannedDate": "2026-03-17T23:30:47.238Z",
+      "Hidden": false,
+      "SizeInBytes": 12798153
+    }
+  },
+  "D:\\GameAssets\\flatabilityicons": {
+    "id": "RDpcR2FtZUFzc2V0c1xmbGF0YWJpbGl0eWljb25z",
+    "mtime": 1773784602196.1396,
+    "size": 0,
+    "metadata": {
+      "Theme": "",
+      "InferredType": "2D Asset",
+      "UserTags": [],
+      "LastScannedDate": "2026-03-17T23:30:47.238Z",
+      "Hidden": false,
+      "SizeInBytes": 2065321
+    }
+  },
+  "D:\\GameAssets\\RPG INVENTORY ICONS V1": {
+    "id": "RDpcR2FtZUFzc2V0c1xSUEcgSU5WRU5UT1JZIElDT05TIFYx",
+    "mtime": 1773784602001.0425,
+    "size": 0,
+    "metadata": {
+      "Theme": "",
+      "InferredType": "2D Asset",
+      "UserTags": [],
+      "LastScannedDate": "2026-03-17T23:30:47.233Z",
+      "Hidden": false,
+      "SizeInBytes": 3223137
+    }
+  },
+  "D:\\GameAssets\\scifiskilliconpack": {
+    "id": "RDpcR2FtZUFzc2V0c1xzY2lmaXNraWxsaWNvbnBhY2s=",
+    "mtime": 1773784602003.047,
+    "size": 0,
+    "metadata": {
+      "Theme": "",
+      "InferredType": "2D Asset",
+      "UserTags": [],
+      "LastScannedDate": "2026-03-17T23:30:47.297Z",
+      "Hidden": false,
+      "SizeInBytes": 8128413
+    }
+  },
+  "D:\\GameAssets\\Shoot Em Up Enemy Sprite Pack": {
+    "id": "RDpcR2FtZUFzc2V0c1xTaG9vdCBFbSBVcCBFbmVteSBTcHJpdGUgUGFjaw==",
+    "mtime": 1773789323319.8767,
+    "size": 0,
+    "metadata": {
+      "Theme": "",
+      "InferredType": "2D Asset",
+      "UserTags": [],
+      "LastScannedDate": "2026-03-17T23:30:47.387Z",
+      "Hidden": false,
+      "SizeInBytes": 1283564
+    }
+  },
+  "D:\\GameAssets\\survivalskillicons": {
+    "id": "RDpcR2FtZUFzc2V0c1xzdXJ2aXZhbHNraWxsaWNvbnM=",
+    "mtime": 1773784602164.1694,
+    "size": 0,
+    "metadata": {
+      "Theme": "",
+      "InferredType": "2D Asset",
+      "UserTags": [],
+      "LastScannedDate": "2026-03-17T23:30:47.471Z",
+      "Hidden": false,
+      "SizeInBytes": 51504486
+    }
+  },
+  "D:\\GameAssets\\survivalarmoricons": {
+    "id": "RDpcR2FtZUFzc2V0c1xzdXJ2aXZhbGFybW9yaWNvbnM=",
+    "mtime": 1773784602003.664,
+    "size": 0,
+    "metadata": {
+      "Theme": "",
+      "InferredType": "2D Asset",
+      "UserTags": [],
+      "LastScannedDate": "2026-03-17T23:30:47.467Z",
+      "Hidden": false,
+      "SizeInBytes": 141469739
+    }
+  },
+  "D:\\GameAssets\\Humble Bundle Starter Pack": {
+    "id": "RDpcR2FtZUFzc2V0c1xIdW1ibGUgQnVuZGxlIFN0YXJ0ZXIgUGFjaw==",
+    "mtime": 1773789573439.8516,
+    "size": 0,
+    "metadata": {
+      "Theme": "",
+      "InferredType": "2D Asset",
+      "UserTags": [],
+      "LastScannedDate": "2026-03-17T23:30:47.452Z",
+      "Hidden": false,
+      "SizeInBytes": 39351551
+    }
+  },
+  "D:\\GameAssets\\bagsandboxesicons": {
+    "id": "RDpcR2FtZUFzc2V0c1xiYWdzYW5kYm94ZXNpY29ucw==",
+    "mtime": 1773784601988.621,
+    "size": 0,
+    "metadata": {
+      "Theme": "",
+      "InferredType": "2D Asset",
+      "UserTags": [],
+      "LastScannedDate": "2026-03-17T23:30:47.540Z",
+      "Hidden": false,
+      "SizeInBytes": 17509711
+    }
+  },
+  "D:\\GameAssets\\rpginventoryiconspackvol1": {
+    "id": "RDpcR2FtZUFzc2V0c1xycGdpbnZlbnRvcnlpY29uc3BhY2t2b2wx",
+    "mtime": 1773784602002.049,
+    "size": 0,
+    "metadata": {
+      "Theme": "",
+      "InferredType": "2D Asset",
+      "UserTags": [],
+      "LastScannedDate": "2026-03-17T23:30:47.509Z",
+      "Hidden": false,
+      "SizeInBytes": 18322323
+    }
+  },
+  "D:\\GameAssets\\RPG ITEMS SET V3": {
+    "id": "RDpcR2FtZUFzc2V0c1xSUEcgSVRFTVMgU0VUIFYz",
+    "mtime": 1773784602001.0425,
+    "size": 0,
+    "metadata": {
+      "Theme": "",
+      "InferredType": "2D Asset",
+      "UserTags": [],
+      "LastScannedDate": "2026-03-17T23:30:47.529Z",
+      "Hidden": false,
+      "SizeInBytes": 14252916
+    }
+  },
+  "D:\\GameAssets\\moderntoolsicons": {
+    "id": "RDpcR2FtZUFzc2V0c1xtb2Rlcm50b29sc2ljb25z",
+    "mtime": 1773784601998.0193,
+    "size": 0,
+    "metadata": {
+      "Theme": "",
+      "InferredType": "2D Asset",
+      "UserTags": [],
+      "LastScannedDate": "2026-03-17T23:30:47.562Z",
+      "Hidden": false,
+      "SizeInBytes": 12825854
+    }
+  },
+  "D:\\GameAssets\\flatweaponicons": {
+    "id": "RDpcR2FtZUFzc2V0c1xmbGF0d2VhcG9uaWNvbnM=",
+    "mtime": 1773784601992.2136,
+    "size": 0,
+    "metadata": {
+      "Theme": "",
+      "InferredType": "2D Asset",
+      "UserTags": [],
+      "LastScannedDate": "2026-03-17T23:30:47.552Z",
+      "Hidden": false,
+      "SizeInBytes": 46369039
+    }
+  },
+  "D:\\GameAssets\\skilliconpack": {
+    "id": "RDpcR2FtZUFzc2V0c1xza2lsbGljb25wYWNr",
+    "mtime": 1773784602003.047,
+    "size": 0,
+    "metadata": {
+      "Theme": "",
+      "InferredType": "2D Asset",
+      "UserTags": [],
+      "LastScannedDate": "2026-03-17T23:30:47.561Z",
+      "Hidden": false,
+      "SizeInBytes": 17304220
+    }
+  },
+  "D:\\GameAssets\\tradingicons": {
+    "id": "RDpcR2FtZUFzc2V0c1x0cmFkaW5naWNvbnM=",
+    "mtime": 1773784602003.664,
+    "size": 0,
+    "metadata": {
+      "Theme": "",
+      "InferredType": "2D Asset",
+      "UserTags": [],
+      "LastScannedDate": "2026-03-17T23:30:47.582Z",
+      "Hidden": false,
+      "SizeInBytes": 19685803
+    }
+  },
+  "D:\\GameAssets\\cartoonrpgcharacters1": {
+    "id": "RDpcR2FtZUFzc2V0c1xjYXJ0b29ucnBnY2hhcmFjdGVyczE=",
+    "mtime": 1773784601988.621,
+    "size": 0,
+    "metadata": {
+      "Theme": "",
+      "InferredType": "2D Asset",
+      "UserTags": [],
+      "LastScannedDate": "2026-03-17T23:30:47.575Z",
+      "Hidden": false,
+      "SizeInBytes": 23787666
+    }
+  },
+  "D:\\GameAssets\\RPG survival character": {
+    "id": "RDpcR2FtZUFzc2V0c1xSUEcgc3Vydml2YWwgY2hhcmFjdGVy",
+    "mtime": 1773784602002.049,
+    "size": 0,
+    "metadata": {
+      "Theme": "",
+      "InferredType": "2D Asset",
+      "UserTags": [],
+      "LastScannedDate": "2026-03-17T23:30:47.575Z",
+      "Hidden": false,
+      "SizeInBytes": 787861
+    }
+  },
+  "D:\\GameAssets\\rpgarmorsets": {
+    "id": "RDpcR2FtZUFzc2V0c1xycGdhcm1vcnNldHM=",
+    "mtime": 1773784602002.049,
+    "size": 0,
+    "metadata": {
+      "Theme": "",
+      "InferredType": "2D Asset",
+      "UserTags": [],
+      "LastScannedDate": "2026-03-17T23:30:47.583Z",
+      "Hidden": false,
+      "SizeInBytes": 47706191
+    }
+  },
+  "D:\\GameAssets\\2D Characters": {
+    "id": "RDpcR2FtZUFzc2V0c1wyRCBDaGFyYWN0ZXJz",
+    "mtime": 1773784601985.928,
+    "size": 0,
+    "metadata": {
+      "Theme": "",
+      "InferredType": "2D Asset",
+      "UserTags": [],
+      "LastScannedDate": "2026-03-17T23:30:47.589Z",
+      "Hidden": false,
+      "SizeInBytes": 1176292
+    }
+  },
+  "D:\\GameAssets\\guiicons": {
+    "id": "RDpcR2FtZUFzc2V0c1xndWlpY29ucw==",
+    "mtime": 1773784601994.5176,
+    "size": 0,
+    "metadata": {
+      "Theme": "",
+      "InferredType": "2D Asset",
+      "UserTags": [],
+      "LastScannedDate": "2026-03-17T23:30:47.599Z",
+      "Hidden": false,
+      "SizeInBytes": 193144717
+    }
+  },
+  "D:\\GameAssets\\fantasyequipment": {
+    "id": "RDpcR2FtZUFzc2V0c1xmYW50YXN5ZXF1aXBtZW50",
+    "mtime": 1773784601991.2078,
+    "size": 0,
+    "metadata": {
+      "Theme": "",
+      "InferredType": "2D Asset",
+      "UserTags": [],
+      "LastScannedDate": "2026-03-17T23:30:47.596Z",
+      "Hidden": false,
+      "SizeInBytes": 19557345
+    }
+  },
+  "D:\\GameAssets\\charactersforanimation": {
+    "id": "RDpcR2FtZUFzc2V0c1xjaGFyYWN0ZXJzZm9yYW5pbWF0aW9u",
+    "mtime": 1773784601988.621,
+    "size": 0,
+    "metadata": {
+      "Theme": "",
+      "InferredType": "2D Asset",
+      "UserTags": [],
+      "LastScannedDate": "2026-03-17T23:30:47.608Z",
+      "Hidden": false,
+      "SizeInBytes": 99741636
+    }
+  },
+  "D:\\GameAssets\\_audio": {
+    "id": "RDpcR2FtZUFzc2V0c1xfYXVkaW8=",
+    "mtime": 1773793429565.2627,
+    "size": 0,
+    "metadata": {
+      "Theme": "",
+      "InferredType": "Audio",
+      "UserTags": [],
+      "LastScannedDate": "2026-03-18T02:42:29.757Z",
+      "Hidden": true,
+      "SizeInBytes": 2483080136
+    }
+  },
+  "D:\\GameAssets\\Exclusive DLC Pack (BTA tier)": {
+    "id": "RDpcR2FtZUFzc2V0c1xFeGNsdXNpdmUgRExDIFBhY2sgKEJUQSB0aWVyKQ==",
+    "mtime": 1773784601989.6284,
+    "size": 0,
+    "metadata": {
+      "Theme": "",
+      "InferredType": "2D Asset",
+      "UserTags": [],
+      "LastScannedDate": "2026-03-17T23:30:47.667Z",
+      "Hidden": false,
+      "SizeInBytes": 1126910690
+    }
+  },
+  "D:\\GameAssets\\Character creator RPG Maker": {
+    "id": "RDpcR2FtZUFzc2V0c1xDaGFyYWN0ZXIgY3JlYXRvciBSUEcgTWFrZXI=",
+    "mtime": 1773784601989.6284,
+    "size": 0,
+    "metadata": {
+      "Theme": "",
+      "InferredType": "2D Asset",
+      "UserTags": [],
+      "LastScannedDate": "2026-03-17T23:30:47.673Z",
+      "Hidden": false,
+      "SizeInBytes": 10064044
+    }
+  },
+  "D:\\GameAssets\\pixeleffectscollectionvol1": {
+    "id": "RDpcR2FtZUFzc2V0c1xwaXhlbGVmZmVjdHNjb2xsZWN0aW9udm9sMQ==",
+    "mtime": 1773784601999.0264,
+    "size": 0,
+    "metadata": {
+      "Theme": "",
+      "InferredType": "2D Asset",
+      "UserTags": [],
+      "LastScannedDate": "2026-03-17T23:30:47.701Z",
+      "Hidden": false,
+      "SizeInBytes": 9497642
+    }
+  },
+  "D:\\GameAssets\\graphics": {
+    "id": "RDpcR2FtZUFzc2V0c1xncmFwaGljcw==",
+    "mtime": 1773784601994.5176,
+    "size": 0,
+    "metadata": {
+      "Theme": "",
+      "InferredType": "2D Asset",
+      "UserTags": [],
+      "LastScannedDate": "2026-03-17T23:30:47.769Z",
+      "Hidden": false,
+      "SizeInBytes": 19434987
+    }
+  },
+  "D:\\GameAssets\\rpgitems_retropack": {
+    "id": "RDpcR2FtZUFzc2V0c1xycGdpdGVtc19yZXRyb3BhY2s=",
+    "mtime": 1773784602002.049,
+    "size": 0,
+    "metadata": {
+      "Theme": "",
+      "InferredType": "2D Asset",
+      "UserTags": [],
+      "LastScannedDate": "2026-03-17T23:30:47.857Z",
+      "Hidden": false,
+      "SizeInBytes": 1772317
+    }
+  },
+  "D:\\GameAssets\\Medieval Icons": {
+    "id": "RDpcR2FtZUFzc2V0c1xNZWRpZXZhbCBJY29ucw==",
+    "mtime": 1773784601998.0193,
+    "size": 0,
+    "metadata": {
+      "Theme": "",
+      "InferredType": "2D Asset",
+      "UserTags": [],
+      "LastScannedDate": "2026-03-17T23:30:47.995Z",
+      "Hidden": false,
+      "SizeInBytes": 83425397
+    }
+  },
+  "D:\\GameAssets\\animalsrpgsprites": {
+    "id": "RDpcR2FtZUFzc2V0c1xhbmltYWxzcnBnc3ByaXRlcw==",
+    "mtime": 1773784601988.621,
+    "size": 0,
+    "metadata": {
+      "Theme": "",
+      "InferredType": "2D Asset",
+      "UserTags": [],
+      "LastScannedDate": "2026-03-17T23:30:47.977Z",
+      "Hidden": false,
+      "SizeInBytes": 2826123
+    }
+  },
+  "D:\\GameAssets\\gdm-winter-village-game-assets": {
+    "id": "RDpcR2FtZUFzc2V0c1xnZG0td2ludGVyLXZpbGxhZ2UtZ2FtZS1hc3NldHM=",
+    "mtime": 1773784601994.5176,
+    "size": 0,
+    "metadata": {
+      "Theme": "",
+      "InferredType": "2D Asset",
+      "UserTags": [],
+      "LastScannedDate": "2026-03-17T23:30:48.046Z",
+      "Hidden": false,
+      "SizeInBytes": 9722049
+    }
+  },
+  "D:\\GameAssets\\2disometrictilepack": {
+    "id": "RDpcR2FtZUFzc2V0c1wyZGlzb21ldHJpY3RpbGVwYWNr",
+    "mtime": 1773784601987.4363,
+    "size": 0,
+    "metadata": {
+      "Theme": "",
+      "InferredType": "2D Asset",
+      "UserTags": [],
+      "LastScannedDate": "2026-03-17T23:30:48.084Z",
+      "Hidden": false,
+      "SizeInBytes": 33396132
+    }
+  },
+  "D:\\GameAssets\\weaponandarmoriconpack": {
+    "id": "RDpcR2FtZUFzc2V0c1x3ZWFwb25hbmRhcm1vcmljb25wYWNr",
+    "mtime": 1773784602004.6704,
+    "size": 0,
+    "metadata": {
+      "Theme": "",
+      "InferredType": "2D Asset",
+      "UserTags": [],
+      "LastScannedDate": "2026-03-17T23:30:47.959Z",
+      "Hidden": false,
+      "SizeInBytes": 104596302
+    }
+  },
+  "D:\\GameAssets\\pixelcharacterscollectionvol1": {
+    "id": "RDpcR2FtZUFzc2V0c1xwaXhlbGNoYXJhY3RlcnNjb2xsZWN0aW9udm9sMQ==",
+    "mtime": 1773784601999.0264,
+    "size": 0,
+    "metadata": {
+      "Theme": "",
+      "InferredType": "2D Asset",
+      "UserTags": [],
+      "LastScannedDate": "2026-03-17T23:30:48.110Z",
+      "Hidden": false,
+      "SizeInBytes": 166035218
+    }
+  },
+  "D:\\GameAssets\\2D Cute Characters": {
+    "id": "RDpcR2FtZUFzc2V0c1wyRCBDdXRlIENoYXJhY3RlcnM=",
+    "mtime": 1773789580882.2278,
+    "size": 0,
+    "metadata": {
+      "Theme": "",
+      "InferredType": "2D Asset",
+      "UserTags": [],
+      "LastScannedDate": "2026-03-17T23:30:48.334Z",
+      "Hidden": false,
+      "SizeInBytes": 5926531
+    }
+  },
+  "D:\\GameAssets\\2dtop_downtileset": {
+    "id": "RDpcR2FtZUFzc2V0c1wyZHRvcF9kb3dudGlsZXNldA==",
+    "mtime": 1773784601988.0542,
+    "size": 0,
+    "metadata": {
+      "Theme": "",
+      "InferredType": "2D Asset",
+      "UserTags": [],
+      "LastScannedDate": "2026-03-17T23:30:48.355Z",
+      "Hidden": false,
+      "SizeInBytes": 16517374
+    }
+  },
+  "D:\\GameAssets\\timefantasy_characters": {
+    "id": "RDpcR2FtZUFzc2V0c1x0aW1lZmFudGFzeV9jaGFyYWN0ZXJz",
+    "mtime": 1773784602003.664,
+    "size": 0,
+    "metadata": {
+      "Theme": "",
+      "InferredType": "2D Asset",
+      "UserTags": [],
+      "LastScannedDate": "2026-03-17T23:30:48.472Z",
+      "Hidden": false,
+      "SizeInBytes": 1780155
+    }
+  },
+  "D:\\GameAssets\\gdm-tropical-island-game-assets": {
+    "id": "RDpcR2FtZUFzc2V0c1xnZG0tdHJvcGljYWwtaXNsYW5kLWdhbWUtYXNzZXRz",
+    "mtime": 1773784601994.5176,
+    "size": 0,
+    "metadata": {
+      "Theme": "",
+      "InferredType": "2D Asset",
+      "UserTags": [],
+      "LastScannedDate": "2026-03-17T23:30:48.459Z",
+      "Hidden": false,
+      "SizeInBytes": 16969433
+    }
+  },
+  "D:\\GameAssets\\spellbookmegapack": {
+    "id": "RDpcR2FtZUFzc2V0c1xzcGVsbGJvb2ttZWdhcGFjaw==",
+    "mtime": 1773784602003.664,
+    "size": 0,
+    "metadata": {
+      "Theme": "",
+      "InferredType": "2D Asset",
+      "UserTags": [],
+      "LastScannedDate": "2026-03-17T23:30:48.531Z",
+      "Hidden": false,
+      "SizeInBytes": 343594158
+    }
+  },
+  "D:\\GameAssets\\7soulsrpggraphics_uipack": {
+    "id": "RDpcR2FtZUFzc2V0c1w3c291bHNycGdncmFwaGljc191aXBhY2s=",
+    "mtime": 1773784601988.0542,
+    "size": 0,
+    "metadata": {
+      "Theme": "",
+      "InferredType": "2D Asset",
+      "UserTags": [],
+      "LastScannedDate": "2026-03-17T23:30:48.762Z",
+      "Hidden": false,
+      "SizeInBytes": 6628313
+    }
+  },
+  "D:\\GameAssets\\RPG Graphics Pack - Sprites": {
+    "id": "RDpcR2FtZUFzc2V0c1xSUEcgR3JhcGhpY3MgUGFjayAtIFNwcml0ZXM=",
+    "mtime": 1773784602001.0425,
+    "size": 0,
+    "metadata": {
+      "Theme": "",
+      "InferredType": "2D Asset",
+      "UserTags": [],
+      "LastScannedDate": "2026-03-17T23:30:48.757Z",
+      "Hidden": false,
+      "SizeInBytes": 4687475
+    }
+  },
+  "D:\\GameAssets\\fairytaleiconsmegapack": {
+    "id": "RDpcR2FtZUFzc2V0c1xmYWlyeXRhbGVpY29uc21lZ2FwYWNr",
+    "mtime": 1773784601989.6284,
+    "size": 0,
+    "metadata": {
+      "Theme": "",
+      "InferredType": "2D Asset",
+      "UserTags": [],
+      "LastScannedDate": "2026-03-17T23:30:48.934Z",
+      "Hidden": false,
+      "SizeInBytes": 429399017
+    }
+  },
+  "D:\\GameAssets\\Fantasy_RPG DLC Pack": {
+    "id": "RDpcR2FtZUFzc2V0c1xGYW50YXN5X1JQRyBETEMgUGFjaw==",
+    "mtime": 1773784601991.2078,
+    "size": 0,
+    "metadata": {
+      "Theme": "",
+      "InferredType": "2D Asset",
+      "UserTags": [],
+      "LastScannedDate": "2026-03-17T23:30:48.938Z",
+      "Hidden": false,
+      "SizeInBytes": 589883739
+    }
+  },
+  "D:\\GameAssets\\fantasyiconsmegapack": {
+    "id": "RDpcR2FtZUFzc2V0c1xmYW50YXN5aWNvbnNtZWdhcGFjaw==",
+    "mtime": 1773784601991.2078,
+    "size": 0,
+    "metadata": {
+      "Theme": "",
+      "InferredType": "2D Asset",
+      "UserTags": [],
+      "LastScannedDate": "2026-03-17T23:30:49.028Z",
+      "Hidden": false,
+      "SizeInBytes": 827634308
+    }
+  },
+  "D:\\GameAssets\\Medieval Fantasy Characters": {
+    "id": "RDpcR2FtZUFzc2V0c1xNZWRpZXZhbCBGYW50YXN5IENoYXJhY3RlcnM=",
+    "mtime": 1773784601997.513,
+    "size": 0,
+    "metadata": {
+      "Theme": "",
+      "InferredType": "2D Asset",
+      "UserTags": [],
+      "LastScannedDate": "2026-03-17T23:30:49.136Z",
+      "Hidden": false,
+      "SizeInBytes": 2235013
+    }
+  },
+  "D:\\GameAssets\\_3dstuff": {
+    "id": "RDpcR2FtZUFzc2V0c1xfM2RzdHVmZg==",
+    "mtime": 1773789358471.5078,
+    "size": 0,
+    "metadata": {
+      "Theme": "",
+      "InferredType": "3D Model",
+      "UserTags": [],
+      "LastScannedDate": "2026-03-17T23:30:49.273Z",
+      "Hidden": true,
+      "SizeInBytes": 5372240629
+    }
+  },
+  "D:\\GameAssets\\7soulsrpggraphics_iconpack": {
+    "id": "RDpcR2FtZUFzc2V0c1w3c291bHNycGdncmFwaGljc19pY29ucGFjaw==",
+    "mtime": 1773784601988.0542,
+    "size": 0,
+    "metadata": {
+      "Theme": "",
+      "InferredType": "2D Asset",
+      "UserTags": [],
+      "LastScannedDate": "2026-03-17T23:30:49.214Z",
+      "Hidden": false,
+      "SizeInBytes": 7958235
+    }
+  },
+  "D:\\GameAssets\\RPG Graphics Pack - Icons": {
+    "id": "RDpcR2FtZUFzc2V0c1xSUEcgR3JhcGhpY3MgUGFjayAtIEljb25z",
+    "mtime": 1773784602000.0261,
+    "size": 0,
+    "metadata": {
+      "Theme": "",
+      "InferredType": "2D Asset",
+      "UserTags": [],
+      "LastScannedDate": "2026-03-17T23:30:49.214Z",
+      "Hidden": false,
+      "SizeInBytes": 7708926
+    }
+  },
+  "D:\\GameAssets\\Segel 2D Characters Bundle": {
+    "id": "RDpcR2FtZUFzc2V0c1xTZWdlbCAyRCBDaGFyYWN0ZXJzIEJ1bmRsZQ==",
+    "mtime": 1773784602003.047,
+    "size": 0,
+    "metadata": {
+      "Theme": "",
+      "InferredType": "2D Asset",
+      "UserTags": [],
+      "LastScannedDate": "2026-03-17T23:30:49.078Z",
+      "Hidden": false,
+      "SizeInBytes": 318847519
+    }
+  },
+  "D:\\GameAssets\\Polygon City Pack - Environment and Interior": {
+    "id": "RDpcR2FtZUFzc2V0c1xQb2x5Z29uIENpdHkgUGFjayAtIEVudmlyb25tZW50IGFuZCBJbnRlcmlvcg==",
+    "mtime": 1773784602000.0261,
+    "size": 0,
+    "metadata": {
+      "Theme": "",
+      "InferredType": "2D Asset",
+      "UserTags": [],
+      "LastScannedDate": "2026-03-17T23:30:49.683Z",
+      "Hidden": false,
+      "SizeInBytes": 110309758
+    }
+  },
+  "D:\\GameAssets\\2D Game art bundle 2018": {
+    "id": "RDpcR2FtZUFzc2V0c1wyRCBHYW1lIGFydCBidW5kbGUgMjAxOA==",
+    "mtime": 1773784601985.928,
+    "size": 0,
+    "metadata": {
+      "Theme": "",
+      "InferredType": "2D Asset",
+      "UserTags": [],
+      "LastScannedDate": "2026-03-17T23:30:51.026Z",
+      "Hidden": false,
+      "SizeInBytes": 6301772475
+    }
+  },
+  "D:\\msdownld.tmp": {
+    "id": "RDpcbXNkb3dubGQudG1w",
+    "mtime": 1775697070261.317,
+    "size": 0,
+    "metadata": {
+      "Theme": "",
+      "InferredType": "Unknown",
+      "UserTags": [],
+      "LastScannedDate": "2026-04-09T01:11:11.638Z",
+      "Hidden": false,
+      "SizeInBytes": 152
+    }
+  },
+  "D:\\Toontrack": {
+    "id": "RDpcVG9vbnRyYWNr",
+    "mtime": 1775697070360.661,
+    "size": 0,
+    "metadata": {
+      "Theme": "",
+      "InferredType": "Unknown",
+      "UserTags": [],
+      "LastScannedDate": "2026-04-09T01:11:11.748Z",
+      "Hidden": false,
+      "SizeInBytes": 8679102
+    }
+  },
+  "D:\\Godot_v4.6.1": {
+    "id": "RDpcR29kb3RfdjQuNi4x",
+    "mtime": 1775697070416.8533,
+    "size": 0,
+    "metadata": {
+      "Theme": "",
+      "InferredType": "Unknown",
+      "UserTags": [],
+      "LastScannedDate": "2026-04-09T01:11:11.793Z",
+      "Hidden": false,
+      "SizeInBytes": 172508848
+    }
+  },
+  "D:\\OneDriveTemp": {
+    "id": "RDpcT25lRHJpdmVUZW1w",
+    "mtime": 1775697070497.2705,
+    "size": 0,
+    "metadata": {
+      "Theme": "",
+      "InferredType": "Unknown",
+      "UserTags": [],
+      "LastScannedDate": "2026-04-09T01:11:11.793Z",
+      "Hidden": false,
+      "SizeInBytes": 152
+    }
+  },
+  "D:\\Godot_v4.4.1": {
+    "id": "RDpcR29kb3RfdjQuNC4x",
+    "mtime": 1775697070500.6628,
+    "size": 0,
+    "metadata": {
+      "Theme": "",
+      "InferredType": "Unknown",
+      "UserTags": [],
+      "LastScannedDate": "2026-04-09T01:11:11.793Z",
+      "Hidden": false,
+      "SizeInBytes": 156549520
+    }
+  },
+  "D:\\VstPlugins": {
+    "id": "RDpcVnN0UGx1Z2lucw==",
+    "mtime": 1775697070549.7144,
+    "size": 0,
+    "metadata": {
+      "Theme": "",
+      "InferredType": "Unknown",
+      "UserTags": [],
+      "LastScannedDate": "2026-04-09T01:11:11.901Z",
+      "Hidden": false,
+      "SizeInBytes": 22139583
+    }
+  },
+  "D:\\Software": {
+    "id": "RDpcU29mdHdhcmU=",
+    "mtime": 1773011965699.42,
+    "size": 0,
+    "metadata": {
+      "Theme": "",
+      "InferredType": "Unknown",
+      "UserTags": [],
+      "LastScannedDate": "2026-04-09T01:11:11.755Z",
+      "Hidden": false,
+      "SizeInBytes": 353108036
+    }
+  },
+  "D:\\Vicky": {
+    "id": "RDpcVmlja3k=",
+    "mtime": 1771293614008.793,
+    "size": 0,
+    "metadata": {
+      "Theme": "",
+      "InferredType": "2D Asset",
+      "UserTags": [],
+      "LastScannedDate": "2026-04-09T01:11:12.382Z",
+      "Hidden": false,
+      "SizeInBytes": 1949488944
+    }
+  },
+  "D:\\Wondershare": {
+    "id": "RDpcV29uZGVyc2hhcmU=",
+    "mtime": 1742862390696.5835,
+    "size": 0,
+    "metadata": {
+      "Theme": "",
+      "InferredType": "Unknown",
+      "UserTags": [],
+      "LastScannedDate": "2026-04-09T01:11:15.769Z",
+      "Hidden": false,
+      "SizeInBytes": 315893291
+    }
+  },
+  "D:\\Desktop": {
+    "id": "RDpcRGVza3RvcA==",
+    "mtime": 1775610463876.7097,
+    "size": 0,
+    "metadata": {
+      "Theme": "",
+      "InferredType": "2D Asset",
+      "UserTags": [],
+      "LastScannedDate": "2026-04-09T01:11:15.942Z",
+      "Hidden": false,
+      "SizeInBytes": 41023842
+    }
+  },
+  "D:\\Audio Stuff": {
+    "id": "RDpcQXVkaW8gU3R1ZmY=",
+    "mtime": 1774306597269.4373,
+    "size": 0,
+    "metadata": {
+      "Theme": "",
+      "InferredType": "Audio",
+      "UserTags": [],
+      "LastScannedDate": "2026-04-09T01:11:19.266Z",
+      "Hidden": false,
+      "SizeInBytes": 4167841766
+    }
+  },
+  "D:\\Downloads": {
+    "id": "RDpcRG93bmxvYWRz",
+    "mtime": 1775610495009.8525,
+    "size": 0,
+    "metadata": {
+      "Theme": "",
+      "InferredType": "2D Asset",
+      "UserTags": [],
+      "LastScannedDate": "2026-04-09T01:11:21.958Z",
+      "Hidden": false,
+      "SizeInBytes": 1062461353
+    }
+  },
+  "D:\\libresprite": {
+    "id": "RDpcbGlicmVzcHJpdGU=",
+    "mtime": 1774146129233.9832,
+    "size": 0,
+    "metadata": {
+      "Theme": "",
+      "InferredType": "2D Asset",
+      "UserTags": [],
+      "LastScannedDate": "2026-04-09T01:11:22.403Z",
+      "Hidden": false,
+      "SizeInBytes": 133622734
+    }
+  },
+  "D:\\GOG_Games": {
+    "id": "RDpcR09HX0dhbWVz",
+    "mtime": 1769813770129.5288,
+    "size": 0,
+    "metadata": {
+      "Theme": "",
+      "InferredType": "Unknown",
+      "UserTags": [],
+      "LastScannedDate": "2026-04-09T01:11:24.989Z",
+      "Hidden": false,
+      "SizeInBytes": 66451700528
+    }
+  },
+  "D:\\Battle.net": {
+    "id": "RDpcQmF0dGxlLm5ldA==",
+    "mtime": 1772501021183.7563,
+    "size": 0,
+    "metadata": {
+      "Theme": "",
+      "InferredType": "Unknown",
+      "UserTags": [],
+      "LastScannedDate": "2026-04-09T01:11:26.668Z",
+      "Hidden": false,
+      "SizeInBytes": 759528902
+    }
+  },
+  "D:\\oneplux": {
+    "id": "RDpcb25lcGx1eA==",
+    "mtime": 1769912888147.4749,
+    "size": 0,
+    "metadata": {
+      "Theme": "",
+      "InferredType": "2D Asset",
+      "UserTags": [],
+      "LastScannedDate": "2026-04-09T01:11:26.721Z",
+      "Hidden": false,
+      "SizeInBytes": 2101197987
+    }
+  },
+  "D:\\GRABACIONES": {
+    "id": "RDpcR1JBQkFDSU9ORVM=",
+    "mtime": 1772830870036.573,
+    "size": 0,
+    "metadata": {
+      "Theme": "",
+      "InferredType": "Unknown",
+      "UserTags": [],
+      "LastScannedDate": "2026-04-09T01:11:28.901Z",
+      "Hidden": false,
+      "SizeInBytes": 51191971420
+    }
+  },
+  "D:\\Mis Memorias": {
+    "id": "RDpcTWlzIE1lbW9yaWFz",
+    "mtime": 1769811226778.396,
+    "size": 0,
+    "metadata": {
+      "Theme": "",
+      "InferredType": "2D Asset",
+      "UserTags": [],
+      "LastScannedDate": "2026-04-09T01:11:29.099Z",
+      "Hidden": false,
+      "SizeInBytes": 1244444338
+    }
+  },
+  "D:\\Pictures": {
+    "id": "RDpcUGljdHVyZXM=",
+    "mtime": 1774654597709.9783,
+    "size": 0,
+    "metadata": {
+      "Theme": "",
+      "InferredType": "2D Asset",
+      "UserTags": [],
+      "LastScannedDate": "2026-04-09T01:12:00.826Z",
+      "Hidden": false,
+      "SizeInBytes": 1923937681
+    }
+  },
+  "D:\\GAMES ROMS": {
+    "id": "RDpcR0FNRVMgUk9NUw==",
+    "mtime": 1773110955863.0266,
+    "size": 0,
+    "metadata": {
+      "Theme": "",
+      "InferredType": "Unknown",
+      "UserTags": [],
+      "LastScannedDate": "2026-04-09T01:12:45.707Z",
+      "Hidden": false,
+      "SizeInBytes": 142258250762
+    }
+  }
+}

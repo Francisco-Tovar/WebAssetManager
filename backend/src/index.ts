@@ -29,9 +29,6 @@ scanner.startWatching();
 io.on('connection', (socket) => {
   console.log(`Frontend connected: ${socket.id}`);
   
-  // Send initial state
-  socket.emit('initial-state', scanner.getContainers());
-
   socket.on('disconnect', () => {
     console.log(`Frontend disconnected: ${socket.id}`);
   });

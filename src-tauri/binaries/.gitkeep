@@ -1,0 +1,7 @@
+// This is a placeholder file.
+// Place your compiled backend .exe here with the target-triple suffix:
+//   backend-x86_64-pc-windows-msvc.exe
+//
+// To compile the backend, run from the project root:
+//   cd backend && npm run build
+//   npx -y @yao-pkg/pkg dist/index.js --targets node20-win-x64 --output ../src-tauri/binaries/backend-x86_64-pc-windows-msvc.exe

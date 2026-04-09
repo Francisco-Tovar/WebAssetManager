@@ -41,15 +41,20 @@ function App() {
   }, [isDragging]);
 
   useEffect(() => {
+    // 1. Fetch initial state via REST to avoid missing early scanning results
+    fetch('http://localhost:3001/api/containers')
+      .then(r => r.json())
+      .then(data => setContainers(data))
+      .catch(err => console.error('Failed to fetch containers', err));
+
     socket.on('connect', () => setConnected(true));
     socket.on('disconnect', () => setConnected(false));
 
-    socket.on('initial-state', (initial: Container[]) => {
-      setContainers(initial);
-    });
-
     socket.on('container-added', (c: Container) => {
-      setContainers(prev => [...prev, c]);
+      setContainers(prev => {
+        if (prev.find(p => p.id === c.id)) return prev;
+        return [...prev, c];
+      });
     });
 
     socket.on('container-updated', (c: Container) => {
@@ -64,7 +69,6 @@ function App() {
     return () => {
       socket.off('connect');
       socket.off('disconnect');
-      socket.off('initial-state');
       socket.off('container-added');
       socket.off('container-updated');
       socket.off('container-removed');
